@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartilha Digital — Tecnologias de Acessibilidade para o Ensino-Aprendizagem no IFAM Campus Maués</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link">Ir diretamente para o conteúdo principal</a>
+
+  <!-- Barra de Acessibilidade -->
+  <header class="barra-acessibilidade" role="region" aria-label="Ferramentas de acessibilidade">
+    <div class="container barra-flex">
+      <span class="badge-ifam">IFAM • Campus Maués • (2024–2026)</span>
+      <div class="controles-a11y">
+        <button type="button" id="btn-diminuir" aria-label="Diminuir tamanho da letra">A-</button>
+        <button type="button" id="btn-resetar" aria-label="Tamanho padrão da letra">A</button>
+        <button type="button" id="btn-aumentar" aria-label="Aumentar tamanho da letra">A+</button>
+        <button type="button" id="btn-contraste" aria-pressed="false">Alto Contraste</button>
+        <button type="button" id="btn-ler" aria-pressed="false">🔊 Ouvir Cartilha</button>
+        <button type="button" id="btn-parar-tudo" aria-label="Parar leitura da cartilha" disabled>⏹️ Parar</button>
+        <button type="button" id="btn-pdf" class="btn-destaque">📄 Salvar em PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Barra de Busca Rápida e Navegação de Páginas -->
+  <section class="barra-busca" aria-label="Buscar conteúdo ou navegar pelas páginas">
+    <div class="container busca-flex">
+      <label for="campo-busca" class="rotulo-busca">🔍 Buscar:</label>
+      <input
+        type="search"
+        id="campo-busca"
+        placeholder="Ex.: baixa visão, cegueira, surdez, Libras, pedal, TDAH, autismo, Cboard..."
+      >
+      <button type="button" id="btn-limpar-busca">Limpar</button>
+      <button type="button" id="btn-ver-todas" aria-pressed="false">📑 Ver todas as páginas</button>
+    </div>
+  </section>
+
+  <!-- Conteúdo Principal Paginado -->
+  <main id="conteudo-principal" class="container">
+
+    <!-- PÁGINA 1: CAPA -->
+    <section id="pagina-1" class="pagina-cartilha pagina-ativa" data-pagina="1" aria-label="Página 1: Capa">
+      <div class="ornamento-cabecalho" aria-hidden="true"></div>
+      <div class="etiqueta-pagina">Página 1 de 12 • Capa</div>
+      <div class="capa-cartao">
+        <div class="motivo-guarana" aria-hidden="true">
+          <svg viewBox="0 0 120 44" width="120" height="44" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 34 Q36 10 66 24 T114 14" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2.2" stroke-linecap="round"/>
+            <ellipse cx="32" cy="21" rx="8" ry="11" transform="rotate(-18 32 21)" fill="#9e2a2b" stroke="#fff8e7" stroke-width="1.5"/>
+            <circle cx="32" cy="21" r="3.2" fill="#fff8e7"/>
+            <ellipse cx="56" cy="23" rx="7.5" ry="10.5" transform="rotate(14 56 23)" fill="#9e2a2b" stroke="#fff8e7" stroke-width="1.5"/>
+            <circle cx="56" cy="23" r="3" fill="#fff8e7"/>
+            <path d="M74 20 C82 8, 98 10, 102 22 C90 25, 80 24, 74 20 Z" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.6)" stroke-width="1.4"/>
+          </svg>
+        </div>
+        <p class="subtitulo-institucional">Projeto de Conclusão de Curso Técnico • Informática</p>
+        <h1>Tecnologias de Acessibilidade para o Ensino-Aprendizagem no IFAM- <i>Campus</i> Maués</h1>
+        <p class="lead">
+          Cartilha prática para docentes e servidores do IFAM <i>Campus</i> Maués. Para cada necessidade específica,
+          explica o que é, como o estudante pode se apresentar, o que fazer em sala e quais ferramentas usar,
+          com prioridade para as gratuitas ou de baixo custo.
+        </p>
+
+        <div class="ficha-expediente" role="region" aria-label="Expediente e créditos">
+          <div class="expediente-grid">
+            <div><strong>Instituição:</strong> IFAM • <i>Campus</i> Maués</div>
+            <div><strong>Curso:</strong> Técnico em Informática</div>
+            <div><strong>Ano:</strong> 2026</div>
+            <div><strong>Localidade:</strong> Maués — AM</div>
+          </div>
+          <p class="nota-acessibilidade-capa">
+            <strong>Nota de acessibilidade:</strong> Conteúdo estruturado para leitura por voz, ajuste de fonte,
+            alto contraste, exportação em PDF e navegação por páginas ou visão contínua.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÁGINA 2: APRESENTAÇÃO -->
+    <section id="pagina-2" class="pagina-cartilha secao-audivel" data-pagina="2" aria-label="Página 2: Apresentação">
+      <div class="ornamento-cabecalho" aria-hidden="true"></div>
+      <div class="etiqueta-pagina">Página 2 de 12 • Apresentação</div>
+      <div class="cabecalho-secao">
+        <h2>Apresentação</h2>
+        <div class="acoes-secao">
+          <button type="button" class="btn-ler-secao" aria-pressed="false">🔊 Ouvir página</button>
+          <button type="button" class="btn-parar-secao" aria-label="Parar leitura da página" disabled>⏹️ Parar</button>
+        </div>
+      </div>
+      <div class="box-apresentacao">
+        <p>
+          Esta cartilha ajuda docentes e servidores do IFAM Campus Maués a saber <strong>o que fazer</strong> quando
+          um estudante tem uma necessidade específica. Vá direto à página da necessidade (veja o sumário).
+          Cada página responde a quatro perguntas: <strong>o que é</strong>, <strong>como o estudante pode se apresentar</strong>,
+          <strong>o que fazer em sala</strong> e <strong>quais ferramentas usar</strong>, com prioridade para as gratuitas ou de baixo custo.
+        </p>
+        <p><strong>Antes de começar:</strong></p>
+        <ul>
+          <li>A cartilha não serve para diagnosticar. Observe, converse com o estudante e acione a CAPNE.</li>
+          <li>A escolha do recurso deve considerar a preferência do estudante e a barreira que ele enfrenta, e não apenas o diagnóstico.</li>
+          <li>Teste a ferramenta com o estudante antes de adotá-la para toda a turma.</li>
+          <li>Recursos, planos e compatibilidade mudam: reconfira antes de instalar ou comprar.</li>
+        </ul>
+        <p><strong>Etiquetas dos cartões:</strong> Gratuita, Baixo custo, Recurso físico (kit CAPNE 2027), Paga (só referência) e
+          Estratégia (não é ferramenta: é uma forma de organizar a aula ou o material).</p>
+      </div>
+    </section>
+
+    <!-- PÁGINA 3: SUMÁRIO -->
+    <nav id="pagina-3" class="pagina-cartilha" data-pagina="3" aria-label="Página 3: Sumário">
+      <div class="ornamento-cabecalho" aria-hidden="true"></div>
+      <div class="etiqueta-pagina">Página 3 de 12 • Sumário</div>
+      <div class="cabecalho-secao">
+        <h2>Sumário: qual é a necessidade do estudante?</h2>
+      </div>
+      <div class="box-sumario">
+        <ol class="lista-sumario">
+          <li><a href="#pagina-2" data-ir-pagina="2"><span>Apresentação e como usar a cartilha</span><span class="num-pag-sumario">Pág. 2</span></a></li>
+          <li><a href="#pagina-4" data-ir-pagina="4"><span>Baixa visão — Lupa e contraste do Windows, celular</span><span class="num-pag-sumario">Pág. 4</span></a></li>
+          <li><a href="#pagina-5" data-ir-pagina="5"><span>Cegueira — NVDA, DOSVOX, Braille</span><span class="num-pag-sumario">Pág. 5</span></a></li>
+          <li><a href="#pagina-6" data-ir-pagina="6"><span>Surdez e deficiência auditiva — VLibras, Hand Talk, transcrição</span><span class="num-pag-sumario">Pág. 6</span></a></li>
+          <li><a href="#pagina-7" data-ir-pagina="7"><span>Deficiência física (motora) — Teclas de Aderência, voz, pedal</span><span class="num-pag-sumario">Pág. 7</span></a></li>
+          <li><a href="#pagina-8" data-ir-pagina="8"><span>Dislexia e deficiência intelectual — Leitor Imersivo, Clareza e Foco, Leitura Fácil</span><span class="num-pag-sumario">Pág. 8</span></a></li>
+          <li><a href="#pagina-9" data-ir-pagina="9"><span>TDAH — Sessões de concentração, Google Keep, temporizador</span><span class="num-pag-sumario">Pág. 9</span></a></li>
+          <li><a href="#pagina-10" data-ir-pagina="10"><span>Transtorno do Espectro Autista (TEA) — Rotina visual, abafador, alternativas ao papel</span><span class="num-pag-sumario">Pág. 10</span></a></li>
+          <li><a href="#pagina-11" data-ir-pagina="11"><span>TEA: estudante não verbal ou com pouca fala — Cboard, ARASAAC, prancha impressa</span><span class="num-pag-sumario">Pág. 11</span></a></li>
+          <li><a href="#pagina-12" data-ir-pagina="12"><span>Fontes e referências</span><span class="num-pag-sumario">Pág. 12</span></a></li>
+        </ol>
+      </div>
+    </nav>
+
+    <!-- PÁGINA 4: BAIXA VISÃO -->
+    <article id="pagina-4" class="pagina-cartilha cartao-secao secao-audivel item-buscavel" data-pagina="4">
+      <div class="ornamento-cabecalho" aria-hidden="true"></div>
+      <div class="etiqueta-pagina">Página 4 de 12 • Baixa visão</div>
+      <div class="cabecalho-secao">
+        <h2>Baixa visão</h2>
+        <div class="acoes-secao">
+          <button type="button" class="btn-ler-secao" aria-pressed="false">🔊 Ouvir página</button>
+          <button type="button" class="btn-parar-secao" aria-label="Parar leitura da página" disabled>⏹️ Parar</button>
+        </div>
+      </div>
+      <div class="grade-cards">
+        <div class="mini-card">
+          <h3>O que é</h3>
+          <p>É a perda importante da visão que não se corrige totalmente com óculos ou lentes, mas que ainda permite enxergar com ajuda de ampliação, contraste e boa iluminação. Pelo Decreto 5.296/2004, é a acuidade visual entre 0,3 e 0,05 no melhor olho, com a melhor correção. O quanto cada pessoa enxerga varia muito, mesmo com a mesma acuidade.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Como o estudante pode se apresentar</h3>
+          <ul><li>Dificuldade para ver detalhes e para ler letra comum ou cores sem contraste.</li><li>Dificuldade para reconhecer pessoas e objetos de longe.</li><li>Sensibilidade à luz.</li><li>Pode parecer desatento ou inquieto por não conseguir ver o material.</li></ul>
+        </div>
+        <div class="mini-card">
+          <h3>O que fazer em sala</h3>
+          <ul><li>Pergunte ao estudante o que ele enxerga melhor e como prefere receber o material.</li><li>Use letras maiores, cores fortes e contraste; controle a iluminação.</li><li>Leia em voz alta o que escreve na lousa e envie os arquivos digitais com texto selecionável.</li><li>Deixe o caminho livre na sala e avise quando mudar os móveis.</li><li>Ofereça guia de leitura e plano inclinado, se ajudarem.</li></ul>
+        </div>
+      </div>
+      <h3>Ferramentas e recursos</h3>
+      <div class="grade-ferramentas">
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • Windows</span>
+          <h3>Lupa, contraste e ajustes de tela do Windows</h3>
+          <p><strong>Serve para:</strong> ampliar a tela, aumentar o contraste, o texto e o ponteiro do mouse.</p>
+          <p><strong>Como usar:</strong> Lupa: Windows + sinal de mais (+). Contraste: Configurações &gt; Acessibilidade &gt; Temas de contraste.</p>
+          <p><strong>Custo:</strong> gratuito, já vem no Windows; funciona sem internet.</p>
+          <p><strong>Onde:</strong> <a href="https://support.microsoft.com/pt-BR/Accessibility/windows/make-windows-easier-to-see" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • Linux</span>
+          <h3>KMag (KMagnifier)</h3>
+          <p><strong>Serve para:</strong> ampliar a tela como uma lupa nos computadores com Linux.</p>
+          <p><strong>Como usar:</strong> abra o KMag e escolha a área a ampliar.</p>
+          <p><strong>Custo:</strong> gratuito e de código aberto.</p>
+          <p><strong>Onde:</strong> <a href="https://apps.kde.org/pt-br/kmag/" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • celular</span>
+          <h3>Recursos de visão do Android e Be My Eyes</h3>
+          <p><strong>Serve para:</strong> ler com letra e contraste ajustáveis (Modo de Leitura), identificar o que há por perto pela câmera (Lookout) e pedir ajuda de voluntários por vídeo (Be My Eyes).</p>
+          <p><strong>Como usar:</strong> nas configurações de acessibilidade do Android; Be My Eyes pelo aplicativo.</p>
+          <p><strong>Custo:</strong> Be My Eyes é gratuito; para os apps do Android, confirme na Play Store.</p>
+          <p><strong>Onde:</strong> <a href="https://www.android.com/intl/pt-BR_br/accessibility/vision/" target="_blank" rel="noopener noreferrer">Android</a> • <a href="https://apps.apple.com/app/id905177575" target="_blank" rel="noopener noreferrer">Be My Eyes</a></p>
+          <p class="dica-uso"><strong>Atenção:</strong> o Be My Eyes depende de internet e a página consultada cita iPhone e iPad; confirme para o aparelho do estudante.</p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Recurso físico (kit CAPNE 2027)</span>
+          <h3>Lupa eletrônica portátil, teclado ampliado de alto contraste, plano inclinado e régua de leitura</h3>
+          <p><strong>Serve para:</strong> ampliar textos e imagens, identificar as teclas, posicionar o material e acompanhar as linhas.</p>
+          <p><strong>Custo:</strong> previstos para 2027, conforme a demanda de cada estudante; o kit não informa valores.</p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Paga (só referência)</span>
+          <h3>ZoomText (ampliador) e JAWS (leitor de tela)</h3>
+          <p><strong>Serve para:</strong> recursos profissionais com mais funções que os gratuitos.</p>
+          <p><strong>Custo:</strong> licença por assinatura ou compra com manutenção; valor sob consulta.</p>
+          <p><strong>Onde:</strong> <a href="https://vispero.com/?p=22905" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+          <p class="dica-uso"><strong>Atenção:</strong> considere só se a Lupa do Windows e o NVDA (página 5) não atenderem depois de testados.</p>
+        </div>
+      </div>
+      <p class="dica-uso"><strong>Fontes:</strong> Decreto nº 5.296/2004; UNA-SUS/UFMA (2023), <em>Inclusão escolar da pessoa com Deficiência Visual</em>; DGE/Ministério da Educação de Portugal (2008); Microsoft; Google; Be My Eyes; Vispero; Kit de Acessibilidade CAPNE-CMA 2027.</p>
+    </article>
+
+    <!-- PÁGINA 5: CEGUEIRA -->
+    <article id="pagina-5" class="pagina-cartilha cartao-secao secao-audivel item-buscavel" data-pagina="5">
+      <div class="ornamento-cabecalho" aria-hidden="true"></div>
+      <div class="etiqueta-pagina">Página 5 de 12 • Cegueira</div>
+      <div class="cabecalho-secao">
+        <h2>Cegueira</h2>
+        <div class="acoes-secao">
+          <button type="button" class="btn-ler-secao" aria-pressed="false">🔊 Ouvir página</button>
+          <button type="button" class="btn-parar-secao" aria-label="Parar leitura da página" disabled>⏹️ Parar</button>
+        </div>
+      </div>
+      <div class="grade-cards">
+        <div class="mini-card">
+          <h3>O que é</h3>
+          <p>É a perda total da visão ou uma visão muito pequena, que não permite ler texto comum nem acompanhar a lousa. Pelo Decreto 5.296/2004, é a acuidade visual igual ou menor que 0,05 no melhor olho, com a melhor correção. O estudante cego aprende principalmente pelo tato (Braille) e pela audição.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Como o estudante pode se apresentar</h3>
+          <ul><li>Não acessa o que está na lousa, nos slides, nas imagens e nos materiais impressos comuns.</li><li>Depende de descrição verbal, de material em Braille ou de arquivos digitais lidos por voz.</li><li>Precisa saber como a sala está organizada e ser avisado quando algo muda.</li></ul>
+        </div>
+        <div class="mini-card">
+          <h3>O que fazer em sala</h3>
+          <ul><li>Leia em voz alta o que escreve e descreva o que mostra (imagens, gráficos, slides).</li><li>Envie os materiais em formato digital com texto selecionável e imagens descritas.</li><li>Avise quando mudar a disposição da sala.</li><li>Permita o uso de leitor de tela, Braille e gravação de áudio.</li><li>Combine com o estudante e com a CAPNE a melhor forma de receber os materiais.</li></ul>
+        </div>
+      </div>
+      <h3>Ferramentas e recursos</h3>
+      <div class="grade-ferramentas">
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • Windows</span>
+          <h3>NVDA</h3>
+          <p><strong>Serve para:</strong> ler a tela do computador em voz alta, para navegar no sistema, ler documentos e acessar a internet.</p>
+          <p><strong>Como usar:</strong> instale no computador do laboratório ou do atendimento e configure a voz em português.</p>
+          <p><strong>Custo:</strong> gratuito e de código aberto; leve para computadores simples. Exige tempo para aprender os comandos.</p>
+          <p><strong>Onde:</strong> <a href="https://www.nvaccess.org/download/" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • Windows</span>
+          <h3>DOSVOX</h3>
+          <p><strong>Serve para:</strong> usar o computador com voz em português, com interface simples para quem está começando.</p>
+          <p><strong>Como usar:</strong> instale e siga o menu falado.</p>
+          <p><strong>Custo:</strong> gratuito; criado na UFRJ.</p>
+          <p><strong>Onde:</strong> <a href="http://www.intervox.nce.ufrj.br/dosvox/" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • celular</span>
+          <h3>Leitor de tela do celular (TalkBack no Android) e Be My Eyes</h3>
+          <p><strong>Serve para:</strong> usar o celular por voz e pedir ajuda de voluntários por vídeo.</p>
+          <p><strong>Como usar:</strong> TalkBack em Configurações &gt; Acessibilidade.</p>
+          <p><strong>Custo:</strong> confirme o custo e a versão na loja de aplicativos.</p>
+          <p><strong>Onde:</strong> <a href="https://www.android.com/intl/pt-BR_br/accessibility/vision/" target="_blank" rel="noopener noreferrer">Android</a> • <a href="https://apps.apple.com/app/id905177575" target="_blank" rel="noopener noreferrer">Be My Eyes</a></p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Recurso físico (kit CAPNE 2027)</span>
+          <h3>Reglete e punção</h3>
+          <p><strong>Serve para:</strong> escrever em Braille à mão.</p>
+          <p><strong>Custo:</strong> quantidade a definir após levantamento individual; o kit não informa valores.</p>
+        </div>
+      </div>
+      <p class="dica-uso"><strong>Fontes:</strong> Decreto nº 5.296/2004; DGE/Ministério da Educação de Portugal (2008); UNA-SUS/UFMA (2023); Kusumaningtyas (2026); Avelar e Freire (2022); Kit de Acessibilidade CAPNE-CMA 2027.</p>
+    </article>
+
+    <!-- PÁGINA 6: SURDEZ E DEFICIÊNCIA AUDITIVA -->
+    <article id="pagina-6" class="pagina-cartilha cartao-secao secao-audivel item-buscavel" data-pagina="6">
+      <div class="ornamento-cabecalho" aria-hidden="true"></div>
+      <div class="etiqueta-pagina">Página 6 de 12 • Surdez e deficiência auditiva</div>
+      <div class="cabecalho-secao">
+        <h2>Surdez e deficiência auditiva</h2>
+        <div class="acoes-secao">
+          <button type="button" class="btn-ler-secao" aria-pressed="false">🔊 Ouvir página</button>
+          <button type="button" class="btn-parar-secao" aria-label="Parar leitura da página" disabled>⏹️ Parar</button>
+        </div>
+      </div>
+      <div class="grade-cards">
+        <div class="mini-card">
+          <h3>O que é</h3>
+          <p>Deficiência auditiva é a perda de audição nos dois ouvidos, parcial ou total, de 41 dB ou mais (Decreto 5.296/2004). Pessoa surda é a que compreende o mundo principalmente por experiências visuais e usa, em geral, a Libras (Decreto 5.626/2005). Nem todo estudante com perda auditiva conhece Libras: alguns usam aparelho auditivo ou a escrita.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Como o estudante pode se apresentar</h3>
+          <ul><li>Pode não acompanhar explicações faladas, avisos e vídeos sem legenda.</li><li>Depende de recursos visuais, de intérprete de Libras ou da escrita.</li><li>O português escrito pode ser segunda língua, o que aparece na escrita e nas provas.</li></ul>
+        </div>
+        <div class="mini-card">
+          <h3>O que fazer em sala</h3>
+          <ul><li>Fale de frente, em ritmo normal, e evite explicar de costas para a turma.</li><li>Mostre o roteiro da aula no início (lousa, slide ou impresso).</li><li>Envie o material ao intérprete de Libras com antecedência.</li><li>Use vídeos com legenda, mesmo quando houver intérprete.</li><li>Se o estudante não usa Libras, escreva; pergunte o que ele precisa.</li><li>Avalie a escrita pelo sentido e diga "surdo", não "surdo-mudo".</li></ul>
+        </div>
+      </div>
+      <h3>Ferramentas e recursos</h3>
+      <div class="grade-ferramentas">
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • Governo Federal</span>
+          <h3>VLibras</h3>
+          <p><strong>Serve para:</strong> traduzir texto, áudio e vídeo para Libras em computador, sites e celular.</p>
+          <p><strong>Como usar:</strong> instale o plugin no site ou o aplicativo no celular.</p>
+          <p><strong>Custo:</strong> gratuito e de código aberto.</p>
+          <p><strong>Onde:</strong> <a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+          <p class="dica-uso"><strong>Atenção:</strong> é apoio automático e não substitui o intérprete de Libras.</p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Baixo custo • celular</span>
+          <h3>Hand Talk</h3>
+          <p><strong>Serve para:</strong> traduzir português para Libras com avatares (Hugo e Maya), para atendimento e materiais.</p>
+          <p><strong>Como usar:</strong> use o aplicativo ou o site.</p>
+          <p><strong>Custo:</strong> tem versão gratuita com recursos básicos e versão paga (Hand Talk Pro).</p>
+          <p><strong>Onde:</strong> <a href="https://www.handtalk.me/" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+          <p class="dica-uso"><strong>Atenção:</strong> também não substitui o intérprete.</p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • Android</span>
+          <h3>Transcrição Instantânea (Google)</h3>
+          <p><strong>Serve para:</strong> mostrar na tela, em texto, o que está sendo falado, para acompanhar explicações e conversas.</p>
+          <p><strong>Como usar:</strong> deixe o celular perto de quem fala e teste em português antes da aula.</p>
+          <p><strong>Custo:</strong> aplicativo do Google; confirme custo e permissões na Play Store.</p>
+          <p><strong>Onde:</strong> <a href="https://support.google.com/accessibility/android/answer/9158064?hl=pt-BR" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+          <p class="dica-uso"><strong>Atenção:</strong> ruído e termos técnicos podem gerar erros; precisa de conexão.</p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Recurso físico (kit CAPNE 2027)</span>
+          <h3>Microfone remoto (sistema FM ou DM)</h3>
+          <p><strong>Serve para:</strong> levar a voz do professor direto ao aparelho auditivo do estudante, quando for compatível.</p>
+          <p><strong>Custo:</strong> quantidade a definir após levantamento individual; o kit não informa valores.</p>
+        </div>
+      </div>
+      <p class="dica-uso"><strong>Fontes:</strong> Decreto nº 5.296/2004; Decreto nº 5.626/2005 (o art. 23 prevê tradutor e intérprete de Libras em sala nas instituições federais); UFRJ/DIRAC, <em>Orientações Pedagógicas — Surdez</em>; Zenodo (2025); Kit de Acessibilidade CAPNE-CMA 2027.</p>
+    </article>
+
+    <!-- PÁGINA 7: DEFICIÊNCIA FÍSICA -->
+    <article id="pagina-7" class="pagina-cartilha cartao-secao secao-audivel item-buscavel" data-pagina="7">
+      <div class="ornamento-cabecalho" aria-hidden="true"></div>
+      <div class="etiqueta-pagina">Página 7 de 12 • Deficiência física</div>
+      <div class="cabecalho-secao">
+        <h2>Deficiência física (motora)</h2>
+        <div class="acoes-secao">
+          <button type="button" class="btn-ler-secao" aria-pressed="false">🔊 Ouvir página</button>
+          <button type="button" class="btn-parar-secao" aria-label="Parar leitura da página" disabled>⏹️ Parar</button>
+        </div>
+      </div>
+      <div class="grade-cards">
+        <div class="mini-card">
+          <h3>O que é</h3>
+          <p>É a alteração completa ou parcial de um ou mais segmentos do corpo, que compromete a função física (Decreto 5.296/2004). Na sala de aula, o que importa é o que o estudante consegue fazer com as mãos, os braços e o corpo: segurar o lápis, escrever, usar teclado e mouse, alcançar a mesa e se posicionar.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Como o estudante pode se apresentar</h3>
+          <ul><li>Dificuldade para segurar o lápis (preensão) e para escrever.</li><li>Dificuldade para usar teclado e mouse comuns.</li><li>Necessidade de ajustar a altura da mesa e a postura.</li></ul>
+        </div>
+        <div class="mini-card">
+          <h3>O que fazer em sala</h3>
+          <ul><li>Organize espaços, bancadas e estações para o acesso livre.</li><li>Prefira primeiro soluções em software ou recursos que o computador já tem.</li><li>Ofereça outra forma de entrada: voz, uma tecla por vez ou acionador.</li><li>Pergunte ao estudante o que funciona melhor para ele.</li></ul>
+        </div>
+      </div>
+      <h3>Ferramentas e recursos</h3>
+      <div class="grade-ferramentas">
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • Windows</span>
+          <h3>Teclas de Aderência</h3>
+          <p><strong>Serve para:</strong> usar atalhos como Ctrl+S apertando uma tecla por vez.</p>
+          <p><strong>Como usar:</strong> pressione Shift cinco vezes seguidas e confirme, ou procure "Teclas de Aderência" nas configurações.</p>
+          <p><strong>Custo:</strong> gratuito, já vem no Windows.</p>
+          <p><strong>Onde:</strong> <a href="https://support.microsoft.com/pt-BR/Accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • Windows</span>
+          <h3>Digitação por Voz</h3>
+          <p><strong>Serve para:</strong> ditar textos em vez de digitar.</p>
+          <p><strong>Como usar:</strong> clique em um campo de texto, pressione Windows + H e fale em português.</p>
+          <p><strong>Custo:</strong> gratuita no Windows 10 e 11; precisa de microfone e internet.</p>
+          <p><strong>Onde:</strong> <a href="https://support.microsoft.com/pt-br/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+          <p class="dica-uso"><strong>Atenção:</strong> só dita texto; não controla o computador inteiro.</p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Baixo custo • a testar</span>
+          <h3>Acionador de pedal (USB) com Teclado na Tela</h3>
+          <p><strong>Serve para:</strong> usar o computador com o pé: o pedal é programado como uma tecla e escolhe a letra no Teclado na Tela em modo de varredura.</p>
+          <p><strong>Como usar:</strong> abra o Teclado na Tela &gt; Opções &gt; Digitalizar através de teclas; pise no pedal para escolher a tecla destacada.</p>
+          <p><strong>Custo:</strong> o recurso do Windows é gratuito; só o pedal é comprado. Cote 2 a 3 modelos (não encontramos preço confiável em reais).</p>
+          <p><strong>Onde:</strong> <a href="https://support.microsoft.com/pt-BR/Accessibility/windows/use-the-on-screen-keyboard-osk-to-type" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+          <p class="dica-uso"><strong>Atenção:</strong> a Microsoft cita tecla de atalho ou interruptor para a varredura; o uso de pedal é uma combinação sugerida e deve ser testada antes da compra.</p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Recurso físico (kit CAPNE 2027)</span>
+          <h3>Adaptadores de lápis, mouse trackball e mesa com altura regulável</h3>
+          <p><strong>Serve para:</strong> facilitar a preensão do lápis, o acesso ao computador e a adequação da postura.</p>
+          <p><strong>Custo:</strong> previstos para 2027: adaptadores (10), mouse (1), mesa regulável (a definir); o kit não informa valores.</p>
+        </div>
+      </div>
+      <p class="dica-uso"><strong>Fontes:</strong> Decreto nº 5.296/2004; Microsoft; Morimoto (2010); Muniz e Stringhini (2020); Kit de Acessibilidade CAPNE-CMA 2027.</p>
+    </article>
+
+    <!-- PÁGINA 8: DISLEXIA E DEFICIÊNCIA INTELECTUAL -->
+    <article id="pagina-8" class="pagina-cartilha cartao-secao secao-audivel item-buscavel" data-pagina="8">
+      <div class="ornamento-cabecalho" aria-hidden="true"></div>
+      <div class="etiqueta-pagina">Página 8 de 12 • Dificuldades de leitura e compreensão</div>
+      <div class="cabecalho-secao">
+        <h2>Dislexia e deficiência intelectual</h2>
+        <div class="acoes-secao">
+          <button type="button" class="btn-ler-secao" aria-pressed="false">🔊 Ouvir página</button>
+          <button type="button" class="btn-parar-secao" aria-label="Parar leitura da página" disabled>⏹️ Parar</button>
+        </div>
+      </div>
+      <div class="grade-cards">
+        <div class="mini-card">
+          <h3>O que é</h3>
+          <p><strong>Dislexia</strong> é um transtorno específico de aprendizagem, de origem neurológica, com dificuldade para reconhecer palavras com precisão e fluência e para soletrar. <strong>Deficiência intelectual</strong> é o funcionamento intelectual bem abaixo da média, com início antes dos 18 anos e limitações em duas ou mais habilidades do dia a dia, como comunicação e segurança (Decreto 5.296/2004, que ainda usa o termo "deficiência mental"). Só a avaliação de profissionais de saúde confirma o diagnóstico.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Como o estudante pode se apresentar</h3>
+          <ul><li>Leitura lenta ou com esforço e dificuldade com palavras novas.</li><li>Erros de ortografia.</li><li>Dificuldade para entender textos longos ou instruções com muitos passos.</li><li>Atenção: nem todo estudante com essas dificuldades tem dislexia.</li></ul>
+        </div>
+        <div class="mini-card">
+          <h3>O que fazer em sala</h3>
+          <ul><li>Divida as instruções em etapas e destaque o que é mais importante.</li><li>Use frases curtas, linguagem simples e apoio visual (Leitura Fácil).</li><li>Use fonte maior, mais espaço entre linhas e combine fala e imagem.</li><li>Dê tempo extra e aceite outras formas de resposta (oral, múltipla escolha).</li><li>Valorize o esforço e evite rótulos como "preguiçoso".</li></ul>
+        </div>
+      </div>
+      <h3>Ferramentas e recursos</h3>
+      <div class="grade-ferramentas">
+        <div class="card-ferramenta">
+          <span class="tag-cat">Estratégia (não é ferramenta)</span>
+          <h3>Leitura Fácil</h3>
+          <p><strong>Serve para:</strong> adaptar provas, comunicados e materiais com frases curtas, palavras simples e imagens de apoio.</p>
+          <p><strong>Como usar:</strong> siga as diretrizes ao escrever; funciona impresso ou digital.</p>
+          <p><strong>Custo:</strong> gratuita; é um método, não um programa.</p>
+          <p><strong>Onde:</strong> <a href="https://www.inclusion-europe.eu/easy-to-read/" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • Microsoft</span>
+          <h3>Leitor Imersivo</h3>
+          <p><strong>Serve para:</strong> ler textos em voz alta e ajustar a apresentação do texto na tela.</p>
+          <p><strong>Como usar:</strong> disponível em aplicativos como Word, OneNote e Edge.</p>
+          <p><strong>Custo:</strong> depende do aplicativo e da versão instalada; o navegador Edge é gratuito.</p>
+          <p><strong>Onde:</strong> <a href="https://support.microsoft.com/en-us/education/learning-tools" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • navegador</span>
+          <h3>Clareza e Foco</h3>
+          <p><strong>Serve para:</strong> ler com régua de foco, voz alta e verificação de linguagem simples.</p>
+          <p><strong>Como usar:</strong> abra o endereço no navegador.</p>
+          <p><strong>Custo:</strong> gratuita e de código aberto; roda no próprio navegador, sem depender de conexão constante.</p>
+          <p><strong>Onde:</strong> <a href="https://clarityfocus.olacdev.com" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Recurso físico (kit CAPNE 2027)</span>
+          <h3>Régua de leitura</h3>
+          <p><strong>Serve para:</strong> acompanhar as linhas do texto.</p>
+          <p><strong>Custo:</strong> previstas 10 unidades (prioridade alta); o kit não informa valores.</p>
+        </div>
+      </div>
+      <p class="dica-uso">A Lei nº 14.254/2021 prevê acompanhamento integral e identificação precoce para estudantes com dislexia, TDAH ou outro transtorno de aprendizagem. Se notar os sinais acima, converse com a CAPNE.</p>
+      <p class="dica-uso"><strong>Fontes:</strong> Decreto nº 5.296/2004; Lei nº 14.254/2021; International Dyslexia Association (2017), tradução do LANCE/UFSC (2020); Inclusion Europe; Ferreira (2026); Kit de Acessibilidade CAPNE-CMA 2027.</p>
+    </article>
+
+    <!-- PÁGINA 9: TDAH -->
+    <article id="pagina-9" class="pagina-cartilha cartao-secao secao-audivel item-buscavel" data-pagina="9">
+      <div class="ornamento-cabecalho" aria-hidden="true"></div>
+      <div class="etiqueta-pagina">Página 9 de 12 • TDAH</div>
+      <div class="cabecalho-secao">
+        <h2>TDAH</h2>
+        <div class="acoes-secao">
+          <button type="button" class="btn-ler-secao" aria-pressed="false">🔊 Ouvir página</button>
+          <button type="button" class="btn-parar-secao" aria-label="Parar leitura da página" disabled>⏹️ Parar</button>
+        </div>
+      </div>
+      <div class="grade-cards">
+        <div class="mini-card">
+          <h3>O que é</h3>
+          <p>O Transtorno do Déficit de Atenção com Hiperatividade é um transtorno do neurodesenvolvimento. O principal problema é a atenção prolongada, a concentração e a persistência, às vezes com excesso de atividade e impulsividade acima do esperado para a idade, que atrapalham o desempenho. O diagnóstico é feito por profissional de saúde.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Como o estudante pode se apresentar</h3>
+          <ul><li>Perde detalhes, esquece e perde materiais, parece não ouvir e não segue instruções.</li><li>Distrai-se com facilidade e deixa trabalhos incompletos.</li><li>Mexe as mãos e os pés, sai do lugar, fala muito.</li><li>Responde antes de a pergunta terminar e tem dificuldade para esperar a vez.</li></ul>
+        </div>
+        <div class="mini-card">
+          <h3>O que fazer em sala</h3>
+          <ul><li>Divida os trabalhos em etapas curtas e registre as orientações por escrito.</li><li>Deixe o tempo visível (temporizador) e combine sinais de início e fim.</li><li>Permita movimento discreto (faixa elástica na cadeira, almofada).</li><li>Reduza distrações visuais (divisória na mesa).</li><li>Ajude a organizar prazos em um planner ou aplicativo de notas.</li></ul>
+        </div>
+      </div>
+      <h3>Ferramentas e recursos</h3>
+      <div class="grade-ferramentas">
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • Windows</span>
+          <h3>Sessões de concentração (app Relógio)</h3>
+          <p><strong>Serve para:</strong> marcar o tempo da atividade com um temporizador na tela e silenciar as notificações.</p>
+          <p><strong>Como usar:</strong> abra o Relógio &gt; Sessões de concentração &gt; escolha a duração &gt; Iniciar.</p>
+          <p><strong>Custo:</strong> recurso do Windows; a página da Microsoft não informa cobrança.</p>
+          <p><strong>Onde:</strong> <a href="https://support.microsoft.com/pt-br/windows/como-usar-o-foco-no-windows-11-cbcc9ddb-8164-43fa-8919-b9a2af072382" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • celular e web</span>
+          <h3>Google Keep</h3>
+          <p><strong>Serve para:</strong> dividir trabalhos em etapas, guardar orientações e fazer listas de conferência.</p>
+          <p><strong>Como usar:</strong> organize as notas junto com o estudante e evite excesso de informações.</p>
+          <p><strong>Custo:</strong> exige conta Google; confirme o plano gratuito.</p>
+          <p><strong>Onde:</strong> <a href="https://workspace.google.com/products/keep/" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Recurso físico (kit CAPNE 2027)</span>
+          <h3>Temporizador visual, planner, faixa elástica, almofada sensorial e divisória de mesa</h3>
+          <p><strong>Serve para:</strong> mostrar o tempo, organizar tarefas, permitir movimento e reduzir distrações.</p>
+          <p><strong>Custo:</strong> previstos 2027: temporizadores (3), planners (10), faixas (5), almofadas (3), divisórias (3); o kit não informa valores.</p>
+        </div>
+      </div>
+      <p class="dica-uso"><strong>Fontes:</strong> Manual MSD, <em>TDAH</em> (Sulkes, atualizado em 2025); Lei nº 14.254/2021; Microsoft; Kit de Acessibilidade CAPNE-CMA 2027.</p>
+    </article>
+
+    <!-- PÁGINA 10: TEA -->
+    <article id="pagina-10" class="pagina-cartilha cartao-secao secao-audivel item-buscavel" data-pagina="10">
+      <div class="ornamento-cabecalho" aria-hidden="true"></div>
+      <div class="etiqueta-pagina">Página 10 de 12 • TEA</div>
+      <div class="cabecalho-secao">
+        <h2>Transtorno do Espectro Autista (TEA)</h2>
+        <div class="acoes-secao">
+          <button type="button" class="btn-ler-secao" aria-pressed="false">🔊 Ouvir página</button>
+          <button type="button" class="btn-parar-secao" aria-label="Parar leitura da página" disabled>⏹️ Parar</button>
+        </div>
+      </div>
+      <div class="grade-cards">
+        <div class="mini-card">
+          <h3>O que é</h3>
+          <p>É um transtorno do neurodesenvolvimento. Pela Lei nº 12.764/2012, é caracterizado por dificuldade persistente na comunicação e na interação social e por padrões repetitivos e restritos de comportamentos, interesses e atividades. É um espectro: cada estudante é diferente.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Como o estudante pode se apresentar</h3>
+          <ul><li>Dificuldade em manter contato visual, entender gestos e fazer amigos.</li><li>Apego a rotinas e dificuldade com mudanças; interesse intenso por assuntos específicos.</li><li>Incômodo com sons altos, luzes fortes ou texturas, que pode causar agitação.</li><li>Alguns estudantes se incomodam com o papel (brilho, cor branca forte, textura, som).</li></ul>
+        </div>
+        <div class="mini-card">
+          <h3>O que fazer em sala</h3>
+          <ul><li>Antecipe a rotina e avise as mudanças; use quadro de rotina visual.</li><li>Reduza ruído e estímulos: abafador, divisória e local mais calmo.</li><li>Pergunte ao estudante o que o incomoda e ofereça alternativa.</li><li>Escolha o recurso pela barreira e pela preferência dele, não só pelo diagnóstico.</li><li>Em caso de necessidade comprovada, a Lei prevê acompanhante especializado; fale com a CAPNE.</li></ul>
+        </div>
+      </div>
+      <h3>Ferramentas e recursos</h3>
+      <div class="grade-ferramentas">
+        <div class="card-ferramenta">
+          <span class="tag-cat">Estratégia (não é ferramenta)</span>
+          <h3>Alternativas à sensibilidade ao papel</h3>
+          <p><strong>Serve para:</strong> evitar o incômodo com o papel sem prejudicar a atividade.</p>
+          <p><strong>Como usar:</strong> pergunte o que incomoda; teste (1) material digital em computador ou tablet; (2) papel fosco e de cor mais suave em vez do branco brilhante; (3) outro suporte para responder, como o próprio caderno. Teste em pouca quantidade antes de imprimir tudo.</p>
+          <p><strong>Custo:</strong> baixo; o digital evita impressão.</p>
+          <p class="dica-uso"><strong>Atenção:</strong> prática orientada pela CAPNE; não encontramos estudo específico sobre papel.</p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • Microsoft</span>
+          <h3>Leitor Imersivo</h3>
+          <p><strong>Serve para:</strong> ler materiais na tela, com apresentação ajustável e voz alta, no lugar do papel.</p>
+          <p><strong>Como usar:</strong> disponível em Word, OneNote e Edge.</p>
+          <p><strong>Custo:</strong> depende do aplicativo e da versão; o Edge é gratuito.</p>
+          <p><strong>Onde:</strong> <a href="https://support.microsoft.com/en-us/education/learning-tools" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Recurso físico (kit CAPNE 2027)</span>
+          <h3>Abafador de ruídos, divisória de mesa, objetos sensoriais, quadro de rotina e temporizador visual</h3>
+          <p><strong>Serve para:</strong> reduzir som e distrações, ajudar na autorregulação e mostrar a rotina do dia.</p>
+          <p><strong>Custo:</strong> previstos 2027: abafadores (5), kits sensoriais (5), divisórias (3), quadros de rotina (3), temporizadores (3); o kit não informa valores.</p>
+        </div>
+      </div>
+      <p class="dica-uso"><strong>Fontes:</strong> Lei nº 12.764/2012; Secretaria da Saúde do Paraná / Ministério da Saúde, <em>TEA</em>; Dias e Mori (2024); Kit de Acessibilidade CAPNE-CMA 2027.</p>
+    </article>
+
+    <!-- PÁGINA 11: TEA NÃO VERBAL -->
+    <article id="pagina-11" class="pagina-cartilha cartao-secao secao-audivel item-buscavel" data-pagina="11">
+      <div class="ornamento-cabecalho" aria-hidden="true"></div>
+      <div class="etiqueta-pagina">Página 11 de 12 • TEA não verbal</div>
+      <div class="cabecalho-secao">
+        <h2>TEA: estudante não verbal ou com pouca fala</h2>
+        <div class="acoes-secao">
+          <button type="button" class="btn-ler-secao" aria-pressed="false">🔊 Ouvir página</button>
+          <button type="button" class="btn-parar-secao" aria-label="Parar leitura da página" disabled>⏹️ Parar</button>
+        </div>
+      </div>
+      <div class="grade-cards">
+        <div class="mini-card">
+          <h3>O que é</h3>
+          <p>Nem todo estudante autista usa a fala como principal forma de comunicação. Alguns se comunicam por figuras (pictogramas), gestos, escrita ou aplicativos. A Comunicação Aumentativa e Alternativa (CAA) reúne estratégias e recursos, como pictogramas, aplicativos e pranchas, que ampliam ou substituem a fala.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Como o estudante pode se apresentar</h3>
+          <ul><li>Comunica-se por gestos, apontando, por figuras, escrita ou aplicativo.</li><li>Pode entender bem o que ouve, mesmo falando pouco ou nada.</li><li>Gestos, mudanças de comportamento e dificuldade de se comunicar também são formas de comunicação, inclusive em momentos de crise.</li></ul>
+        </div>
+        <div class="mini-card">
+          <h3>O que fazer em sala</h3>
+          <ul><li>Aceite respostas por apontar, cartões, escrita, digitação, prancha ou aplicativo.</li><li>Dê tempo para a resposta.</li><li>Em trabalhos em grupo e apresentações, ofereça papéis que não exijam fala.</li><li>Monte, com a CAPNE, uma prancha com poucas figuras (sim, não, preciso de ajuda, quero uma pausa, não entendi).</li></ul>
+        </div>
+      </div>
+      <h3>Ferramentas e recursos</h3>
+      <div class="grade-ferramentas">
+        <div class="card-ferramenta">
+          <span class="tag-cat">Baixo custo • navegador</span>
+          <h3>Cboard</h3>
+          <p><strong>Serve para:</strong> comunicação por símbolos com voz: o estudante toca nos símbolos e o aplicativo fala. Dá para montar pranchas para cada estudante.</p>
+          <p><strong>Como usar:</strong> acesse pelo navegador e personalize a prancha com a CAPNE.</p>
+          <p><strong>Custo:</strong> tem plano gratuito e opções pagas; código aberto.</p>
+          <p><strong>Onde:</strong> <a href="https://www.cboard.io/en/help/" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+          <p class="dica-uso"><strong>Atenção:</strong> as traduções são em grande parte automáticas; teste o português e a voz do navegador antes de usar.</p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Gratuita • pictogramas</span>
+          <h3>ARASAAC</h3>
+          <p><strong>Serve para:</strong> figuras para montar pranchas, cartões e quadros de rotina visual.</p>
+          <p><strong>Como usar:</strong> baixe os pictogramas e imprima ou use no Cboard.</p>
+          <p><strong>Custo:</strong> uso não comercial, com crédito (licença CC BY-NC-SA 4.0, conforme o Cboard); confira os termos no site.</p>
+          <p><strong>Onde:</strong> <a href="https://arasaac.org/about-us" target="_blank" rel="noopener noreferrer">Link oficial</a></p>
+        </div>
+        <div class="card-ferramenta">
+          <span class="tag-cat">Estratégia (não é ferramenta) + recurso físico</span>
+          <h3>Prancha de comunicação impressa</h3>
+          <p><strong>Serve para:</strong> permitir que o estudante expresse sentimentos, dúvidas e necessidades sem depender de internet ou energia.</p>
+          <p><strong>Como usar:</strong> imprima e plastifique as figuras escolhidas com a CAPNE.</p>
+          <p><strong>Custo:</strong> baixo: impressão e plastificação; o kit prevê quantidade a definir após levantamento individual.</p>
+        </div>
+      </div>
+      <p class="dica-uso"><strong>Fontes:</strong> Informar para Incluir: neurodivergência no Transporte Aéreo (SAC/MPor/UFSCar); repositório do Cboard; Kit de Acessibilidade CAPNE-CMA 2027.</p>
+    </article>
+
+    <!-- PÁGINA 12: FONTES E REFERÊNCIAS -->
+    <article id="pagina-12" class="pagina-cartilha cartao-secao secao-audivel item-buscavel" data-pagina="12">
+      <div class="ornamento-cabecalho" aria-hidden="true"></div>
+      <div class="etiqueta-pagina">Página 12 de 12 • Fontes e referências</div>
+      <div class="cabecalho-secao">
+        <h2>Fontes e referências</h2>
+        <div class="acoes-secao">
+          <button type="button" class="btn-ler-secao" aria-pressed="false">🔊 Ouvir página</button>
+          <button type="button" class="btn-parar-secao" aria-label="Parar leitura da página" disabled>⏹️ Parar</button>
+        </div>
+      </div>
+      <p>Recursos, planos e compatibilidade devem ser reconferidos antes do uso, porque mudam com o tempo.</p>
+      <ol>
+        <li>Kit de Acessibilidade CAPNE-CMA 2027 (CAPNE-CMA, IFAM Campus Maués). Fontes oficiais consultadas em 14/12/2026.</li>
+        <li>BRASIL. Decreto nº 5.296, de 2 de dezembro de 2004. <a href="https://planalto.gov.br/ccivil_03/_Ato2004-2006/2004/Decreto/D5296.htm" target="_blank" rel="noopener noreferrer">https://planalto.gov.br/ccivil_03/_Ato2004-2006/2004/Decreto/D5296.htm</a></li>
+        <li>BRASIL. Decreto nº 5.626, de 22 de dezembro de 2005. <a href="https://planalto.gov.br/ccivil_03/_Ato2004-2006/2005/Decreto/D5626.htm" target="_blank" rel="noopener noreferrer">https://planalto.gov.br/ccivil_03/_Ato2004-2006/2005/Decreto/D5626.htm</a></li>
+        <li>BRASIL. Lei nº 12.764, de 27 de dezembro de 2012. <a href="https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/Lei/L12764.htm" target="_blank" rel="noopener noreferrer">https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/Lei/L12764.htm</a></li>
+        <li>BRASIL. Lei nº 14.254, de 30 de novembro de 2021. <a href="https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/Lei/L14254.htm" target="_blank" rel="noopener noreferrer">https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/Lei/L14254.htm</a></li>
+        <li>RAMOS, B. B. de A. et al. (2023). <em>Inclusão escolar da pessoa com Deficiência Visual</em>. Recurso Educativo nº 5. UNA-SUS/UFMA.</li>
+        <li>PORTUGAL. Direção-Geral de Inovação e de Desenvolvimento Curricular (2008). <em>Alunos cegos e com baixa visão: orientações curriculares</em>.</li>
+        <li>UFRJ. Diretoria de Acessibilidade (DIRAC). <em>Orientações Pedagógicas — Surdez</em>. Acessibilidade em Foco.</li>
+        <li>International Dyslexia Association (2017). <em>Dislexia na sala de aula: o que todo professor precisa saber</em>. Tradução: LANCE/UFSC (2020).</li>
+        <li>SULKES, S. B. <em>Transtorno do déficit de atenção com hiperatividade (TDAH)</em>. Manual MSD, versão para a família (atualizado em nov. 2025).</li>
+        <li>Secretaria da Saúde do Paraná / Ministério da Saúde. <em>Transtorno do Espectro Autista (TEA)</em>.</li>
+        <li>DIAS, M. S. U.; MORI, N. N. R. (orient.) (2024). <em>Atividades de inclusão diante a integração sensorial em pessoas com TEA</em>. UEM/PROFEI. Produto educacional.</li>
+        <li>Secretaria Nacional de Aviação Civil; Ministério de Portos e Aeroportos; UFSCar. <em>Informar para Incluir: neurodivergência no Transporte Aéreo</em>.</li>
+        <li>Microsoft. Suporte: <a href="https://support.microsoft.com/pt-BR/Accessibility/windows/make-windows-easier-to-see" target="_blank" rel="noopener noreferrer">Facilitar a visualização</a>; <a href="https://support.microsoft.com/pt-BR/Accessibility/windows/use-the-on-screen-keyboard-osk-to-type" target="_blank" rel="noopener noreferrer">Teclado na Tela</a>; <a href="https://support.microsoft.com/pt-br/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc" target="_blank" rel="noopener noreferrer">Digitação por Voz</a>; <a href="https://support.microsoft.com/pt-br/windows/como-usar-o-foco-no-windows-11-cbcc9ddb-8164-43fa-8919-b9a2af072382" target="_blank" rel="noopener noreferrer">Foco no Windows</a>; <a href="https://support.microsoft.com/en-us/education/learning-tools" target="_blank" rel="noopener noreferrer">Leitor Imersivo</a>.</li>
+        <li>Google. <a href="https://www.android.com/intl/pt-BR_br/accessibility/vision/" target="_blank" rel="noopener noreferrer">Android — acessibilidade para visão</a>; <a href="https://support.google.com/accessibility/android/answer/9158064?hl=pt-BR" target="_blank" rel="noopener noreferrer">Transcrição Instantânea</a>. Be My Eyes: <a href="https://apps.apple.com/app/id905177575" target="_blank" rel="noopener noreferrer">App Store</a>. Vispero: <a href="https://vispero.com/?p=22905" target="_blank" rel="noopener noreferrer">licenças de JAWS e ZoomText</a>.</li>
+        <li>Cboard. Repositório oficial. <a href="https://github.com/cboard-org/cboard" target="_blank" rel="noopener noreferrer">https://github.com/cboard-org/cboard</a></li>
+        <li>MORIMOTO, C. E. (2010). <em>Pedais USB podem ser úteis</em>. Hardware.com.br. MUNIZ, I. R. F.; STRINGHINI, D. (2020). Protótipos de hardware com baixo custo para inclusão digital de pessoas com deficiência motora. SBCAS (Estendido). <a href="https://sol.sbc.org.br/index.php/sbcas_estendido/article/view/11566" target="_blank" rel="noopener noreferrer">https://sol.sbc.org.br/index.php/sbcas_estendido/article/view/11566</a></li>
+        <li>KUSUMANINGTYAS, L. (2026). <em>Exploring Visually Impaired Students' Experiences with NVDA in Learning English</em>. Journal of English Language Teaching. AVELAR, V. H. S.; FREIRE, E. R. C. G. (2022). Comparação entre DOSVOX e NVDA na leitura de formulação algébrica. SBMAC.</li>
+        <li>FERREIRA, A. A. (2026). <em>Clareza &amp; Foco: aplicação web 100% local para leitura cognitiva acessível</em>. Zenodo. DOI: 10.5281/zenodo.24311834. <em>Tecnologias de Tradução e Letramento Digital para Surdos</em> (2025). Zenodo. DOI: 10.5281/zenodo.15022269.</li>
+        <li><em>Guía para evaluar adaptaciones a Lectura Fácil</em> (2026). Zenodo. Inclusion Europe: <a href="https://www.inclusion-europe.eu/easy-to-read/" target="_blank" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read/</a>. Manual do KMag. Debian Manpages.</li>
+        <li>IFAM. <em>Minuta do PDI 2025-2029</em>. Documento institucional sobre políticas de inclusão e acessibilidade.</li>
+      </ol>
+    </article>
+
+    <!-- Controles de Paginação -->
+    <nav class="paginacao-cartilha" aria-label="Navegação entre páginas da cartilha">
+      <button type="button" id="btn-pag-anterior" disabled>⬅️ Página anterior</button>
+      <div class="indicadores-pagina" id="indicadores-pagina" role="group" aria-label="Escolher página"></div>
+      <span id="texto-paginacao" class="texto-paginacao" aria-live="polite">Página 1 de 12</span>
+      <button type="button" id="btn-pag-proxima">Próxima página ➡️</button>
+    </nav>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>IFAM — Instituto Federal de Educação, Ciência e Tecnologia do Amazonas • <i>Campus</i> Maués (2026)</p>
+      <p>Material elaborado no âmbito do PCCT — Curso Técnico em Informática.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
